@@ -1,2 +1,3 @@
-* Utilities.GetReversedString -> ['PeteT' from stackoverflow](https://stackoverflow.com/questions/228038/best-way-to-reverse-a-string)
-* Utilities.RezizeImage -> ['mpen' from stackoverflow](https://stackoverflow.com/questions/1922040/how-to-resize-an-image-c-sharp)
+* ChessApplication.Common.Utilities.GetReversedString -> ['PeteT' from stackoverflow](https://stackoverflow.com/questions/228038/best-way-to-reverse-a-string)
+* ChessApplication.Common.Utilities.RezizeImage -> ['mpen' from stackoverflow](https://stackoverflow.com/questions/1922040/how-to-resize-an-image-c-sharp)
+* ChessApplication.Main.PromptIpAddress -> ['Bas' from stackoverflow](https://stackoverflow.com/questions/5427020/prompt-dialog-in-windows-forms)
